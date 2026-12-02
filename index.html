@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <link rel="icon" href="muro.png" />
+  <link rel="stylesheet" href="style.css">
+  <title>Muro del aula</title>
+</head>
+<body>
+
+  <div class="container">
+    <img src="muro.png" class="muro-logo" alt="">
+    <h1>Muro del aula</h1>
+
+    <form id="tweetForm">
+      <label for="username">Tu nombre de usuario</label>
+      <input type="text" id="username" name="username" required>
+
+      <label for="tweetContent">¿Qué querés compartir?</label>
+      <textarea id="tweetContent" name="tweet" required></textarea>
+
+      <!-- El selector es opcional y muestra archivos de imagen. -->
+      <label for="tweetImage">Imagen (opcional)</label>
+      <input type="file" id="tweetImage" accept="image/*">
+
+      <button type="submit">Publicar</button>
+    </form>
+
+    <button type="button" id="clearButton" class="clear-button">Borrar todo</button>
+    <div id="tweets"></div>
+  </div>
+
+  <script src="script.js"></script>
+</body>
+</html>
